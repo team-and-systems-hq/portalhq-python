@@ -25,7 +25,6 @@ PORTALHQ_URL="https://portal.yourschool.edu.au/"
 PORTALHQ_TOKEN="your-api-token-here"
 ```
 
-> **Note:** Each school has its own PortalHQ domain (e.g. `portal.cas.edu.au`, `news.bcc.net.au`, `news.danebank.nsw.edu.au`). Use the base URL of your school's PortalHQ instance.
 
 ### 2. Use the SDK
 
