@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portalhq"
+dynamic = ["version"]
+description = "Python SDK for the PortalHQ API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "TeamHQ", email = "dev@teamhq.com.au"},
+]
+keywords = ["portalhq", "school", "portal", "api", "sdk", "teamhq"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+dependencies = [
+    "requests>=2.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "responses>=0.20",
+]
+
+[project.urls]
+Homepage = "https://github.com/team-and-systems-hq/portalhq-python"
+Repository = "https://github.com/team-and-systems-hq/portalhq-python"
+Changelog = "https://github.com/team-and-systems-hq/portalhq-python/releases"
+
+[tool.setuptools.dynamic]
+version = {attr = "portalhq._version.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+portalhq = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
