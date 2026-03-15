@@ -53,7 +53,7 @@ class PortalHQClient:
         client = PortalHQClient()  # reads from .env / env vars
         # or
         client = PortalHQClient(
-            base_url="https://demo.portalhq.com.au",
+            base_url="https://portal.yourschool.edu.au",
             token="...",
         )
 

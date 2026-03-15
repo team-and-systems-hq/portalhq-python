@@ -21,9 +21,11 @@ pip install -e ".[dev]"
 Create a `.env` file (or export environment variables):
 
 ```bash
-PORTALHQ_URL="https://your-instance.portalhq.com.au/"
+PORTALHQ_URL="https://portal.yourschool.edu.au/"
 PORTALHQ_TOKEN="your-api-token-here"
 ```
+
+> **Note:** Each school has its own PortalHQ domain (e.g. `portal.cas.edu.au`, `news.bcc.net.au`, `news.danebank.nsw.edu.au`). Use the base URL of your school's PortalHQ instance.
 
 ### 2. Use the SDK
 
@@ -51,7 +53,7 @@ You can also pass credentials directly:
 
 ```python
 client = PortalHQClient(
-    base_url="https://your-instance.portalhq.com.au",
+    base_url="https://portal.yourschool.edu.au",
     token="your-api-token",
 )
 ```
